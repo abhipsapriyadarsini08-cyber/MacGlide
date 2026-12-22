@@ -9,6 +9,8 @@ While a finger is on an active edge, the pointer stays still, so sliding doesn't
 
 Each change shows a small HUD in the middle of the screen with the new level.
 
+![MacGlide HUD](hud.png)
+
 ---
 
 ## Table of contents
